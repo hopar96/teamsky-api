@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: teamsky-api
+  datasource:
+    url: jdbc:mysql://localhost:3306/teamsky
+    username: user
+    password: password
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html

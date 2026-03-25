@@ -1,0 +1,5 @@
+rootProject.name = 'teamsky-api'
+
+include 'core-domain'
+include 'core-infrastructure'
+include 'app-api'
